@@ -1,6 +1,6 @@
 Welcome to the Cacophony wiki!
 
-# Cacophony Proposal
+# Cacophony Design Documents
 
 + [MVP list](mvp-list)
 + [Schemea](schema)
