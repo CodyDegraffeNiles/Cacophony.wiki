@@ -4,7 +4,6 @@ Welcome to the Cacophony wiki!
 
 + [MVP list](mvp-list)
 + [Schemea](schema)
-+ [Routes](routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes)
++ [Frontend routes and components](frontend-routes-and-components)
++ [Backend Routes](backend-routes)
