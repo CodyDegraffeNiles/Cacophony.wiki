@@ -68,7 +68,7 @@
 * optionally `belongs_to parent_message` and `parent_message_id` indexed
 
 
-## `server memberships`
+## `server_memberships`
 | column name                | data type | details                        |
 |----------------------------|-----------|--------------------------------|
 | `id`                       | integer   | not null, primary key          |
@@ -81,7 +81,7 @@
 * `server_id` refers to the `servers` table and is indexed
 
 
-## `dm_server`
+## `dm_servers`
 | column name                | data type | details                        |
 |----------------------------|-----------|--------------------------------|
 | `id`                       | integer   | not null, primary key          |
@@ -92,7 +92,7 @@
 * `belongs_to owner` `owner_id` is indexed
 
 
-## `direct messages`
+## `dm_messages`
 
 | column name                | data type | details                        |
 |----------------------------|-----------|--------------------------------|
@@ -108,7 +108,7 @@
 * `belongs_to author` and `author_id` indexed
 *  optionally `belongs_to parent_message` and `parent_message_id` indexed
 
-## `dm membership`
+## `dm_membership`
 | column name                | data type | details                        |
 |----------------------------|-----------|--------------------------------|
 | `id`                       | integer   | not null, primary key          |
@@ -132,4 +132,4 @@
 | `updated_at`               | datetime  | not null                       |
 
 * `user_id` and `friend_id` both refer to the `users` table and are indexed
-* status determines the status of the friendship `not friends, pending, friends`
+* status determines the status of the friendship (not friends, pending, friends)
