@@ -2,7 +2,7 @@
 
 Cacophony, a Discord clone, is a web-based application that allows users to join different severs and communicate with one through the servers, well as through live chat and direct messaging.
 
-# 1. Hosting on Heroku
+# 1. Hosting on Heroku(March 14, 2022)
    * Website successfully deployed/hosted to Heroku
 
 # 2. New account creation, login, and guest/demo login
