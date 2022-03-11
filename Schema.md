@@ -59,6 +59,6 @@
 | `created_at`        | datetime  | not null                       |
 | `updated_at`        | datetime  | not null                       |
 
-* `belongs_to server` and `server_id` 
+* `belongs_to server` and `server_id` indexed
 * optionally `belongs_to channel` and `channel_id` indexed
 
