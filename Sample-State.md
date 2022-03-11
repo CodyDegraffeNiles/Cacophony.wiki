@@ -1,3 +1,1 @@
 # Sample State
-
-## `users`
