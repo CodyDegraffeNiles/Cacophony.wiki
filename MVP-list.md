@@ -22,6 +22,7 @@ Cacophony, a Discord clone, is a web-based application that allows users to join
 ## 5. Live Chat (March 28, 29)
   *  Server members can communicate in real time with each other.
   *  Messages should also be able to be edited/deleted in real time.
+  *  Web-socket successfully implemented and used
 
 ## 6. Direct Messaging via private servers (March 30, 31)
    * Individuals can direct messaging each other.
