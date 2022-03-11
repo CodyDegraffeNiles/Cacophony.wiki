@@ -18,3 +18,18 @@
 * `has_many servers`
 * `has_many posts`
 * `has_many messages`
+
+## `servers`
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `owner_id`   | string    | not null, foreign key, indexed |
+| `name`       | string    | not null                       |
+| `public`     | boolean   | not null                       |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* `belongs_to owner`
+* uniqueness constraint on the index of `[:owner_id, :name]`
+
