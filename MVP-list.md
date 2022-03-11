@@ -15,7 +15,7 @@ Cacophony, a Discord clone, is a web-based application that allows users to join
   * Signed-in users can join/leave servers.
   * Members of a server can post in the server.
 
-## 4. Channels within servers March (26, 27)
+## 4. Channels within servers (March 26, 27)
   * Server owners can create/delete different channels in the server.
   * These channels can be posted in by the server members.
 
