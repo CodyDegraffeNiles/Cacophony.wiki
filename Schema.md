@@ -54,11 +54,14 @@
 | `id`                | integer   | not null, primary key          |
 | `server_id`         | integer   | not null, foreign key, indexed |
 | `channel_id`        | integer   | indexed, foreign key           |
+| `author_id`         | integer   | not null, foreign key, indexed |
 | `body`              | string    | not null                       |
 | `parent_message_id` | integer   | foreign_key,                   |
 | `created_at`        | datetime  | not null                       |
 | `updated_at`        | datetime  | not null                       |
 
 * `belongs_to server` and `server_id` indexed
+* `belongs_to author` and `author_id` indexed
 * optionally `belongs_to channel` and `channel_id` indexed
+
 
