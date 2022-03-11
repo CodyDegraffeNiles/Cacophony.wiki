@@ -24,12 +24,41 @@
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
-| `owner_id`   | string    | not null, foreign key, indexed |
+| `owner_id`   | integer   | not null, foreign key, indexed |
 | `name`       | string    | not null                       |
 | `public`     | boolean   | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
-* `belongs_to owner`
-* uniqueness constraint on the index of `[:owner_id, :name]`
+* `belongs_to owner` and `owner_id` indexed
+* `has_many channels` 
+* uniqueness constraint on the index of `[:owner_id, :name]`, so that an individual does not own two servers of the same name
+
+## `channels` 
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `server_id`  | integer   | not null, foreign key, indexed |
+| `name`       | string    | not null                       |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* uniqueness constraint on the index of `[:server_id, :name]`, so there are no duplicate channels in a server.
+* `belongs_to server` and `server_id` indexed
+
+## `messages`
+
+| column name         | data type | details                        |
+|---------------------|-----------|--------------------------------|
+| `id`                | integer   | not null, primary key          |
+| `server_id`         | integer   | not null, foreign key, indexed |
+| `channel_id`        | integer   | indexed, foreign key           |
+| `body`              | string    | not null                       |
+| `parent_message_id` | integer   | foreign_key,                   |
+| `created_at`        | datetime  | not null                       |
+| `updated_at`        | datetime  | not null                       |
+
+* `belongs_to server` and `server_id` 
+* optionally `belongs_to channel` and `channel_id` indexed
 
