@@ -7,7 +7,7 @@
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
-| `number_tag`      | integer   | not null                  |
+| `number_tag`      | string    | not null                  |
 | `online`          | string    | not null                 |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
