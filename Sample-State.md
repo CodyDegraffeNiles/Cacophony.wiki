@@ -1,49 +1,91 @@
 # Sample State
 ```javascript 
-  {entities: {
-    chirps: {
+  { entities: {
+    users: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        username: "War Koala",
+        email: "sleepyKoala@gmail.com"
+        numberTag: "#6050",
+        online: "online",
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
-      },
-      3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        username: "The Caveman"
+        email: "stoneage@aol.com",
+        numberTag: "#3155"
+        online: "offline"
       }
     },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",       
+    servers: {
+      5: {
+        id: 5,
+        owner_id: 1,  
+        name: "Koalas Unite",
+        public: true     
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      74: {
+        id: 74,
+        owner_id: 2,
+        name: "Safe Cave",
+        public: false
       }
     },
-    likes: {
-        1: {
-           id: 1, 
-           userId: 2,
-           chirpId: 1
+    channels: {
+        212: {
+           id: 212, 
+           server_id: 74,
+           name: "Fire Starting Tips"
+        },
+       122: {
+           id: 122,
+           server_id: 5,  
+           name: "Sleeping Aids"
+            }
+    },
+    messages:{
+       63: {
+           id: 63, 
+           channel_id: 212,
+           author_id:  2, 
+           body: "Use Flint!"
+           parent_message_id: null;
+       },
+      64: {
+         id: 64,
+         channel_id: 212, 
+         author_id: 5,
+         body: "Thank You!",
+         parent_message_id: 63
         }
-    }
+    },
+    dm_messages: {
+          12: {
+           id: 12, 
+           dm_server_id: 67,
+           author_id:  2, 
+           body: "Want to play a game of League?"
+           parent_message_id: null;
+       },
+          13: {
+           id: 13, 
+           dm_server_id: 67,
+           author_id:  5, 
+           body: "For sure"
+           parent_message_id: 12;
+       },
+     }
   },
   ui: {
     loading: true/false,
-    modal: true/false
+    spinningIcon: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    messageForm: ["Message body cannot be blank"],
+    dmMessageForm: ["Message body cannot be blank"],
+    severForm: ["Server name cannot be blank"],
+    friendshipForm: ["User does not exist"]
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 2 }
 }
