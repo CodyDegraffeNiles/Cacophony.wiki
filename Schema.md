@@ -132,4 +132,4 @@
 | `updated_at`               | datetime  | not null                       |
 
 * `user_id` and `friend_id` both refer to the `users` table and are indexed
-* status determines the status of the friendship (not friends, pending, friends)
+* status determines the status of the friendship (pending, friends)
