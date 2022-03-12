@@ -126,4 +126,4 @@
     friendshipForm: ["User does not exist"]
   },
   session: { currentUserId: 2 }
-} ``` 
+} 
