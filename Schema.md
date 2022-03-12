@@ -85,7 +85,7 @@
 | column name                | data type | details                        |
 |----------------------------|-----------|--------------------------------|
 | `id`                       | integer   | not null, primary key          |
-| `owner_id.                 | integer   | not null, foreign key, indexed |
+| `owner_id`                 | integer   | not null, foreign key, indexed |
 | `created_at`               | datetime  | not null                       |
 | `updated_at`               | datetime  | not null                       |
 
@@ -113,12 +113,12 @@
 |----------------------------|-----------|--------------------------------|
 | `id`                       | integer   | not null, primary key          |
 | `member_id`                | integer   | not null, foreign key, indexed |
-| `server_id`                | integer   | not null, foreign key, indexed |
+| `dm_server_id`             | integer   | not null, foreign key, indexed |
 | `created_at`               | datetime  | not null                       |
 | `updated_at`               | datetime  | not null                       |
 
 * `member_id` refers to the `users` table and is indexed 
-* `server_id refers to the `servers` table and is indexed
+* `dm_server_id refers to the `dm_servers` table and is indexed
 
 ## `friendships`
 
