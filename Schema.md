@@ -100,7 +100,7 @@
 | `dm_server_id`             | integer   | not null, foreign key, indexed |
 | `author_id`                | integer   | not null, foreign key, indexed |
 | `body`                     | string    | not null                       |
-| `parent_message_id`        | integer   | foreign_key,                   |
+| `parent_message_id`        | integer   | foreign_key                   |
 | `created_at`               | datetime  | not null                       |
 | `updated_at`               | datetime  | not null                       |
 
@@ -127,9 +127,9 @@
 | `id`                       | integer   | not null, primary key          |
 | `user_id`                  | integer   | not null, foreign key, indexed |
 | `friend_id`                | integer   | not null, foreign key, indexed |
-| `status`                   | string    | not null,                      |
+| `status`                   | boolean   | not null                      |
 | `created_at`               | datetime  | not null                       |
 | `updated_at`               | datetime  | not null                       |
 
 * `user_id` and `friend_id` both refer to the `users` table and are indexed
-* status determines the status of the friendship (pending, friends)
+* status is a boolean that determines status of the friendship (false(pending), true(friends))
