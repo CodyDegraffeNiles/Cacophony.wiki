@@ -1,6 +1,6 @@
 # Sample State
-```javascript {
-  entities: {
+```javascript 
+  {entities: {
     chirps: {
       1: {
         id: 1,
