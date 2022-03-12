@@ -108,7 +108,7 @@
 * `belongs_to author` and `author_id` indexed
 *  optionally `belongs_to parent_message` and `parent_message_id` indexed
 
-## `dm_membership`
+## `dm_memberships`
 | column name                | data type | details                        |
 |----------------------------|-----------|--------------------------------|
 | `id`                       | integer   | not null, primary key          |
