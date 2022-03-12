@@ -66,7 +66,7 @@
            author_id:  2, 
            body: "Want to play a game of League?"
            parent_message_id: null;
-       },
+          },
           13: {
            id: 13, 
            dm_server_id: 67,
