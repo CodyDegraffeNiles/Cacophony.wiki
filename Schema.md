@@ -132,4 +132,4 @@
 | `updated_at`               | datetime  | not null                       |
 
 * `user_id` and `friend_id` both refer to the `users` table and are indexed
-* status is a boolean that determines status of the friendship (false(pending), true(friends))
+* `status` is a boolean that determines status of the friendship (false(pending), true(friends))
