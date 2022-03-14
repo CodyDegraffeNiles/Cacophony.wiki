@@ -60,7 +60,7 @@
         parent_message_id: 63
         }
     },
-    severMemerships: {
+    serverMemberships: {
       2:{
         id: 2,
         member_id: 1,
