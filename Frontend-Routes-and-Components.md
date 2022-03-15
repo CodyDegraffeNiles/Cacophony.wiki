@@ -16,11 +16,11 @@
     - Server Form 
 - `/servers/edit 
      - Server Form
-- `/channel/show/:channelId 
+- `/channel/show/:channelId`
      -Channel Show 
-- `/channels/new
+- `/channels/new`
      - Channel Form 
-- `/channels/edit
+- `/channels/edit`
      - Channel Form 
 - `/messages/new`
      - Message Form (used for both server messages and dms)
