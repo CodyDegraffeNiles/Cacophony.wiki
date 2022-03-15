@@ -8,7 +8,9 @@
 
 ### `users`
 * `GET /api/users` - returns the user information of displayed servers and for the User Search feature
-* `Get /api/users` - returns a specific user
+* `GET /api/users` - returns a specific user
+* `PATCH /api/users/:userId` - edits a specific user
+* `DELETE /api/users/:userId` - delete a specific user
 * `POST /api/users` - sign up
 
 ### `session`
@@ -32,15 +34,15 @@
 * `DELETE /api/messages/:id` - delete a message
 
 ### `dm_servers`
-* `GET /api/dm_servers` - returns dm_server (filtered by `data/params`)
-* `GET /api/dm_servers/:id` - returns a dm_server
-* `POST /api/dm_servers` - create a dm_server
-* `PATCH /api/dm_servers/:id` - edit a dm_server
-* `DELETE /api/dm_servers/:id` - delete a dm_server
+* `GET /api/dmServers` - returns dm_server (filtered by `data/params`)
+* `GET /api/dmServers/:id` - returns a dm_server
+* `POST /api/dmServers` - create a dm_server
+* `PATCH /api/dmServers/:id` - edit a dm_server
+* `DELETE /api/dmServers/:id` - delete a dm_server
 
 ### `dm_messages` 
-* `POST /api/dm_messages` - post a dm_message
-* `DELETE /api/dm_messages/:id` - delete a dm_message
+* `POST /api/dmMessages` - post a dm_message
+* `DELETE /api/dmMessages/:id` - delete a dm_message
 
 ### `friendships`
 * `POST /api/friendships` - create a friendship
