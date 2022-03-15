@@ -1,26 +1,36 @@
 # Frontend Routes and Components
 
 - `/` 
-  -
-splash/logged out home page
-  -
-* `/login` - login form
-* `/signup` - sign-up from
-* `/servers` - server feed (sidebar)
-* `/dms/userId` - dm feed (shows dms of an individual user)
-* `/users/:userId` - user profile
-* `/servers/:serverId` - server show
-* `/servers/new` - server create form
-* `/servers/edit - server edit form
-* `/channels/new/:serverId` - channel create form, serverId wildcard indicates what server the channel belongs to
-* `/channels/edit/:serverId` - channel edit form 
-
-
-- First item
-- Second item
-- Third item
-    - Indented item
-    - Indented item
-- Fourth item
-
-
+    - Splash/Logged out home page
+- `/login` 
+    - Session Form
+- `/signup` 
+    - Session Form
+- `/users/:userId` 
+     - User Profile
+- `/servers/:userId` 
+    - Server Index : Show all servers for a user
+- `/servers/:serverId` 
+    - Server Show : Show an individual server
+- `/servers/new` 
+    - Server Form 
+- `/servers/edit 
+     - Server Form
+- `/channel/show/:channelId 
+     -Channel Show 
+- `/channels/new
+     - Channel Form 
+- `/channels/edit
+     - Channel Form 
+- `/messages/new`
+     - Message Form (used for both server messages and dms)
+- `/messages/edit`
+     - Message Form (used for both server messages and dms)
+- `/dm/userId` 
+    - DM Index (shows dms of an individual user)
+- `/dmServer/new`
+    - DM Server Form
+- `/dmServe/edit
+    - DM Server Form
+- `/friendships/:userId`
+     - shows all friends of a user
