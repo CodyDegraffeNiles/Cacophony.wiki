@@ -8,7 +8,7 @@
 
 ### `users`
 * `GET /api/users` - returns the user information of displayed servers and for the User Search feature
-
+* `Get /api/users` - returns a specific user
 * `POST /api/users` - sign up
 
 ### `session`
