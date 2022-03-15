@@ -28,6 +28,7 @@
 ### `channels`
 * `POST /api/channels` - create a channel
 * `DELETE /api/channels/:id` - delete a channel
+* `PATCH /api/channels/:id` - edit a channel
 
 ### `messages` 
 * `POST /api/messages` - post a message
