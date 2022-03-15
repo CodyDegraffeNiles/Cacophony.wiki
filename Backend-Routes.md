@@ -2,4 +2,47 @@
 
 ## HTML
 
-* `Get/` : `StaticPagesController#root`
+* `Get/` - `StaticPagesController#root`
+
+## API Endpoints
+
+### `users`
+* `GET /api/users` - returns the user information of displayed servers and for the User Search feature
+
+* `POST /api/users` - sign up
+
+### `session`
+
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
+
+### `servers`
+* `GET /api/servers` = returns servers (filtered by `data/params`)
+* `GET /api/servers/:id` - returns server
+* `POST /api/servers` - creates server
+* `PATCH /api/servers/:id` - edit a server
+* `DELETE /api/servers/:id` - delete a server
+
+### `channels`
+* `POST /api/channels` - create a channel
+* `DELETE /api/channels/:id` - delete a channel
+
+### `messages` 
+* `POST /api/messages` - post a message
+* `DELETE /api/messages/:id` - delete a message
+
+### `dm_servers`
+* `GET /api/dm_servers` = returns dm_server (filtered by `data/params`)
+* `GET /api/dm_servers/:id` - returns a dm_server
+* `POST /api/dm_servers` - create a dm_server
+* `PATCH /api/dm_servers/:id` - edit a dm_server
+* `DELETE /api/dm_servers/:id` - delete a dm_server
+
+### `dm_messages` 
+* `POST /api/dm_messages` - post a dm_message
+* `DELETE /api/dm_messages/:id` - delete a dm_message
+
+### `friendship`
+* `POST /api/friendships` - create a friendship
+* `DELETE /api/friendships/:id` - delete a friendship
+* `PATCH /api/dm_servers/:id` - edit a friendship/convert from pending to active
