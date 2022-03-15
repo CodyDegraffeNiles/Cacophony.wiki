@@ -1,36 +1,36 @@
 # Frontend Routes and Components
 
 - `/` 
-    - Splash/Logged out home page
+    - `Splash`
 - `/login` 
-    - Session Form
+    - `Session Form`
 - `/signup` 
-    - Session Form
+    - `Session Form`
 - `/users/:userId` 
-     - User Profile
+     - `User Profile`
 - `/servers/:userId` 
-    - Server Index : Show all servers for a user
+    - `Server Index` (show all servers for a user)
 - `/servers/:serverId` 
-    - Server Show : Show an individual server
+    - `Server Show` (show an individual server)
 - `/servers/new` 
-    - Server Form 
+    - `Server Form` 
 - `/servers/edit 
-     - Server Form
+     - `Server Form`
 - `/channel/show/:channelId`
-     -Channel Show 
+     - `Channel Show`
 - `/channels/new`
-     - Channel Form 
+     - `Channel Form`
 - `/channels/edit`
-     - Channel Form 
+     - `Channel Form`
 - `/messages/new`
-     - Message Form (used for both server messages and dms)
+     - `Message Form` (used for both server messages and dms)
 - `/messages/edit`
-     - Message Form (used for both server messages and dms)
+     - `Message Form` (used for both server messages and dms)
 - `/dm/userId` 
-    - DM Index (shows dms of an individual user)
+    - `DM Index` (shows dms of an individual user)
 - `/dmServer/new`
-    - DM Server Form
+    - `DM Server Form`
 - `/dmServe/edit
-    - DM Server Form
+    - `DM Server Form`
 - `/friendships/:userId`
-     - shows all friends of a user
+     - `Friends List` (show all friends of an individual user)
