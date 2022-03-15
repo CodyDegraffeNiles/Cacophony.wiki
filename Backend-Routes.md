@@ -32,7 +32,7 @@
 * `DELETE /api/messages/:id` - delete a message
 
 ### `dm_servers`
-* `GET /api/dm_servers` = returns dm_server (filtered by `data/params`)
+* `GET /api/dm_servers` - returns dm_server (filtered by `data/params`)
 * `GET /api/dm_servers/:id` - returns a dm_server
 * `POST /api/dm_servers` - create a dm_server
 * `PATCH /api/dm_servers/:id` - edit a dm_server
