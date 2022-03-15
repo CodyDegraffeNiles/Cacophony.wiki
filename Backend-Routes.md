@@ -20,8 +20,8 @@
 
 ### `servers`
 * `GET /api/servers` = returns servers (filtered by `data/params`)
-* `GET /api/servers/:id` - returns server
-* `POST /api/servers` - creates server
+* `GET /api/servers/:id` - returns a server
+* `POST /api/servers` - creates a server
 * `PATCH /api/servers/:id` - edit a server
 * `DELETE /api/servers/:id` - delete a server
 
