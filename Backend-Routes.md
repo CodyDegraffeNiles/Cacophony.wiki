@@ -45,4 +45,4 @@
 ### `friendships`
 * `POST /api/friendships` - create a friendship
 * `DELETE /api/friendships/:id` - delete a friendship
-* `PATCH /api/dm_servers/:id` - edit a friendship/convert from pending to active
+* `PATCH /api/friendships/:id` - edit a friendship/convert from pending to active
