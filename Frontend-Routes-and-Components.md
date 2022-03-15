@@ -14,7 +14,7 @@
     - `Server Show` (show an individual server)
 - `/servers/new` 
     - `Server Form` 
-- `/servers/edit 
+- `/servers/edit` 
      - `Server Form`
 - `/channel/show/:channelId`
      - `Channel Show`
