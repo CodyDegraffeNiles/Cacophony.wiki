@@ -60,18 +60,6 @@
         parent_message_id: 63
         }
     },
-    serverMemberships: {
-      2:{
-        id: 2,
-        member_id: 1,
-        server_id: 74
-      },
-      32: {
-        id: 32,
-        member: 12,
-        server_id: 23
-      }
-    },
     dmServers: {
       14: {
         id: 14,
@@ -97,13 +85,6 @@
         body: "For sure",
         parentMessageId: 12
       },
-    },
-    dmMemberships: {
-      5: {
-        id: 5,
-        member_id: 5,
-        dmServerID: 14,
-      }
     },
     friendships: {
       1:{
