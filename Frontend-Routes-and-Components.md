@@ -45,8 +45,8 @@
 - `/dmServer/new`
     - `DM Server Form`
 
-- `/dmServe/edit
+- `/dmServe/edit`
     - `DM Server Form`
 
 - `/friendships/:userId`
-     - `Friends List` (show all friends of an individual user)
+     - `Friends List` (show friends of an individual user)
