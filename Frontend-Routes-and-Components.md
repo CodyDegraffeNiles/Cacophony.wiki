@@ -7,7 +7,3 @@
 * `/users/:userId` - user profile
 * `/server/:serverId` - server show
 
-* `/messages/new` - create a chirp
-* `/chirps/:chirpId` - chirp show
-* `/chirps/:chirpId/edit` - update a chirp
-
