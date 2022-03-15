@@ -42,7 +42,7 @@
 * `POST /api/dm_messages` - post a dm_message
 * `DELETE /api/dm_messages/:id` - delete a dm_message
 
-### `friendship`
+### `friendships`
 * `POST /api/friendships` - create a friendship
 * `DELETE /api/friendships/:id` - delete a friendship
 * `PATCH /api/dm_servers/:id` - edit a friendship/convert from pending to active
