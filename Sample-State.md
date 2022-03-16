@@ -6,7 +6,7 @@
       1: {
         id: 1,
         username: "War Koala",
-        email: "sleepyKoala@gmail.com",
+        email: "sleepykoala@gmail.com",
         numberTag: "#6050",
         online: "online",
       },
