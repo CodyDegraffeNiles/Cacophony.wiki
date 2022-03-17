@@ -1,6 +1,6 @@
 Welcome to the Cacophony wiki!
 
-[Live Link](home)
+##[Live Link](home)
 
 # Cacophony Design Documents
 
