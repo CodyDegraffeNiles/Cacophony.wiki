@@ -21,7 +21,7 @@
 - `/servers/new` 
     - `Server Form` 
 
-- `/servers/edit` 
+- `/servers/serverId/edit` 
      - `Server Form`
 
 - `/channel/show/:channelId`
@@ -30,13 +30,13 @@
 - `/channels/new`
      - `Channel Form`
 
-- `/channels/edit`
+- `/channels/channelId/edit`
      - `Channel Form`
 
 - `/messages/new`
      - `Message Form` (used for both server messages and dms)
 
-- `/messages/edit`
+- `/messages/messageId/edit`
      - `Message Form` (used for both server messages and dms)
 
 - `/dm/userId` 
@@ -45,7 +45,7 @@
 - `/dmServer/new`
     - `DM Server Form`
 
-- `/dmServe/edit`
+- `/dmServer/dmSeverId/edit`
     - `DM Server Form`
 
 - `/friendships/:userId`
