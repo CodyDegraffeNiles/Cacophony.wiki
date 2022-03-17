@@ -20,32 +20,32 @@
 
 ### `servers`
 * `GET /api/servers` = returns servers (filtered by `data/params`)
-* `GET /api/servers/:id` - returns a server
+* `GET /api/servers/:server_id` - returns a server
 * `POST /api/servers` - creates a server
-* `PATCH /api/servers/:id` - edit a server
-* `DELETE /api/servers/:id` - delete a server
+* `PATCH /api/servers/:server_id` - edit a server
+* `DELETE /api/servers/:server_id` - delete a server
 
 ### `channels`
 * `POST /api/channels` - create a channel
-* `DELETE /api/channels/:id` - delete a channel
-* `PATCH /api/channels/:id` - edit a channel
+* `DELETE /api/channels/:channel_id` - delete a channel
+* `PATCH /api/channels/:channel_id` - edit a channel
 
 ### `messages` 
 * `POST /api/messages` - post a message
-* `DELETE /api/messages/:id` - delete a message
+* `DELETE /api/messages/:message_id` - delete a message
 
 ### `dm_servers`
 * `GET /api/dm_servers` - returns dm_server (filtered by `data/params`)
-* `GET /api/dm_servers/:id` - returns a dm_server
+* `GET /api/dm_servers/:server_id` - returns a dm_server
 * `POST /api/dm_servers` - create a dm_server
-* `PATCH /api/dm_servers/:id` - edit a dm_server
-* `DELETE /api/dm_servers/:id` - delete a dm_server
+* `PATCH /api/dm_servers/:server_id` - edit a dm_server
+* `DELETE /api/dm_servers/:server_id` - delete a dm_server
 
 ### `dm_messages` 
 * `POST /api/dm_messages` - post a dm_message
-* `DELETE /api/dm_messages/:id` - delete a dm_message
+* `DELETE /api/dm_messages/:message_id` - delete a dm_message
 
 ### `friendships`
 * `POST /api/friendships` - create a friendship
-* `DELETE /api/friendships/:id` - delete a friendship
-* `PATCH /api/friendships/:id` - edit a friendship(convert from pending to active)
+* `DELETE /api/friendships/:friendship_id` - delete a friendship
+* `PATCH /api/friendships/:friendship_id` - edit a friendship(convert from pending to active)
