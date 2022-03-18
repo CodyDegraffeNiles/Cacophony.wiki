@@ -5,7 +5,7 @@
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
-| `username`        | string    | not null, indexed, unique |
+| `username`        | string    | not null, indexed |
 | `email`           | string    | not null, indexed, unique |
 | `number_tag`      | string    | not null                  |
 | `password_digest` | string    | not null                  |
@@ -13,7 +13,8 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-* `username`, `session_token`, and `email` are indexed and unique
+* `session_token`, and `email` are indexed and unique
+* `username` is indexed
 * uniqueness constraint on the index of `[:username, :number_tag]`
 * online indicates user's online status (offline, away, idle, online)
 * `has_many servers`
