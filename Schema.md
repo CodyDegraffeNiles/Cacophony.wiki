@@ -16,7 +16,6 @@
 * `session_token`, and `email` are indexed and unique
 * `username` is indexed
 * uniqueness constraint on the index of `[:username, :number_tag]`
-* online indicates user's online status (offline, away, idle, online)
 * `has_many servers`
 * `has_many messages`
 * `has_many direct_messages`
