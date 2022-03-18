@@ -8,14 +8,12 @@
         username: "War Koala",
         email: "sleepykoala@gmail.com",
         numberTag: "#6050",
-        online: "online",
       },
       2: {
         id: 2,
         username: "The Caveman",
         email: "stoneage@aol.com",
         numberTag: "#3155",
-        online: "offline"
       }
     },
     servers: {
