@@ -7,7 +7,7 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users` - returns the user information of displayed servers and for the User Search feature
+* `GET /api/users` - returns the user information of displayed servers and for the user search feature
 * `GET /api/users/:user_id` - returns a specific user
 * `PATCH /api/users/:user_id` - edits a specific user
 * `DELETE /api/users/:user_id` - delete a specific user
