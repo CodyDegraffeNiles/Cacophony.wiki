@@ -19,7 +19,7 @@
 * `DELETE /api/session` - log out
 
 ### `servers`
-* `GET /api/servers` = returns servers (filtered by `data/params`)
+* `GET /api/servers` - returns servers (filtered by `data/params`)
 * `GET /api/servers/:server_id` - returns a server
 * `POST /api/servers` - creates a server
 * `PATCH /api/servers/:server_id` - edit a server
