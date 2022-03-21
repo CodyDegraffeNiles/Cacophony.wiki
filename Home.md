@@ -1,6 +1,6 @@
 Welcome to the Cacophony wiki!
 
-[Live Link(placeholder)](home) 
+[Live Link](https://cacophony-1.herokuapp.com/#/) 
 
 # Cacophony Design Documents
 
