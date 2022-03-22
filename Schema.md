@@ -78,7 +78,7 @@
 
 * `member_id` refers to the `users` table and is indexed 
 * `server_id` refers to the `servers` table and is indexed
-*uniqueness constraint on the index of `[:member_id, :server_id]`
+* uniqueness constraint on the index of `[:member_id, :server_id]`
 
 
 
