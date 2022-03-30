@@ -101,7 +101,6 @@
 | `dm_server_id`             | integer   | not null, foreign key, indexed |
 | `author_id`                | integer   | not null, foreign key, indexed |
 | `body`                     | string    | not null                       |
-| `parent_message_id`        | integer   | foreign_key                   |
 | `created_at`               | datetime  | not null                       |
 | `updated_at`               | datetime  | not null                       |
 
