@@ -86,11 +86,11 @@
 | column name                | data type | details                        |
 |----------------------------|-----------|--------------------------------|
 | `id`                       | integer   | not null, primary key          |
-| `owner_id`                 | integer   | not null, foreign key, indexed |
+| `owner_id`                 | integer   | foreign key, indexed           |
 | `created_at`               | datetime  | not null                       |
 | `updated_at`               | datetime  | not null                       |
 
-* `belongs_to owner` `owner_id` is indexed
+* `belongs_to owner` `owner_id` is indexed and is optional, only necessary for group dms
 
 
 ## `dm_messages`
