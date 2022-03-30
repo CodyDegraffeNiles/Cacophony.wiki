@@ -118,7 +118,7 @@
 | `updated_at`               | datetime  | not null                       |
 
 * `member_id` refers to the `users` table and is indexed 
-* `dm_server_id refers to the `dm_servers` table and is indexed
+* `dm_server_id` refers to the `dm_servers` table and is indexed
 
 ## `friendships`
 
