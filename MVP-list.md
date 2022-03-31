@@ -26,6 +26,6 @@ Cacophony, a Discord clone, is a web-based application that allows users to join
 
 ## 6. Direct Messaging via private servers (March 30, 31)
    * Individuals can direct messaging each other.
-   * Individuals can search through members of the servers they are of apart of and start dms with them.
+   * Individuals can look through members of the servers they are of apart of and start dms with them.
 
 ## 7. Production README (April 1, 2022)
